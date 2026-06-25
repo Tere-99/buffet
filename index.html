@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Registro de Ventas</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="container">
+        <h3>Carga de Ventas</h3>
+
+        <div class="field">
+            <label for="caja-nombre">Nombre</label>
+            <input type="text" id="caja-nombre" placeholder="Ingrese el cliente">
+        </div>
+
+        <div class="field">
+            <label for="caja-monto">Monto ($)</label>
+            <input type="number" id="caja-monto" placeholder="Ingrese el monto">
+        </div>
+
+        <div class="field">
+            <label for="caja-pago">Medio de Pago</label>
+            <select id="caja-pago">
+                <option value="Efectivo">Efectivo</option>
+                <option value="Mercado Pago">Mercado Pago</option>
+            </select>
+        </div>
+
+        <div class="actions">
+            <button class="primary" onclick="registrarVenta()">Guardar Venta</button>
+            <button class="secondary" onclick="listarVentas()">Listar Ventas</button>
+            <button class="tertiary" onclick="convertirPDF()">Exportar a PDF</button>
+        </div>
+
+        <div class="recent-sales">
+            <h4>Últimas 3 ventas</h4>
+            <div id="recent-sales-container">
+                <p class="no-sales">No hay ventas cargadas aún.</p>
+                <table id="recent-sales-table" hidden>
+                    <thead>
+                        <tr>
+                            <th>#</th>
+                            <th>Nombre</th>
+                            <th>Monto</th>
+                            <th>Medio de Pago</th>
+                            <th>Acción</th>
+                        </tr>
+                    </thead>
+                    <tbody></tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.5.31/jspdf.plugin.autotable.min.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>

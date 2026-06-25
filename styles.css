@@ -1,0 +1,134 @@
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #f0f4ff 0%, #dfe8ff 100%);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #1d2d50;
+}
+
+.container {
+    width: min(520px, 90%);
+    background: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 18px 50px rgba(31, 64, 125, 0.12);
+    padding: 28px 32px;
+}
+
+h3 {
+    margin-top: 0;
+    margin-bottom: 22px;
+    font-size: 1.6rem;
+    letter-spacing: 0.02em;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 18px;
+}
+
+label {
+    font-weight: 600;
+    font-size: 0.98rem;
+}
+
+input,
+select {
+    border: 1px solid #d2d9e8;
+    border-radius: 12px;
+    padding: 12px 14px;
+    font-size: 0.98rem;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+input:focus,
+select:focus {
+    border-color: #4b7cfb;
+    box-shadow: 0 0 0 4px rgba(75, 124, 251, 0.12);
+}
+
+.actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 10px;
+}
+
+button {
+    border: none;
+    border-radius: 12px;
+    padding: 12px 18px;
+    cursor: pointer;
+    font-size: 0.95rem;
+    font-weight: 700;
+    transition: transform 0.16s ease, box-shadow 0.16s ease;
+}
+
+button:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 10px 20px rgba(31, 64, 125, 0.12);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 24px;
+}
+
+thead {
+    background: #eef3ff;
+}
+
+th,
+td {
+    padding: 12px 14px;
+    text-align: left;
+    border-bottom: 1px solid #e3e8f0;
+}
+
+th {
+    font-size: 0.95rem;
+    color: #3c4f76;
+}
+
+.delete-button {
+    background: #ff6b6b;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 700;
+}
+
+.delete-button:hover {
+    background: #e04f4f;
+}
+
+.no-sales {
+    margin-top: 18px;
+    color: #5d6f91;
+    font-size: 0.95rem;
+}
+
+.primary {
+    background: #4b7cfb;
+    color: #ffffff;
+}
+
+.secondary {
+    background: #edf1ff;
+    color: #1d2d50;
+}
+
+.tertiary {
+    background: #f9fafc;
+    color: #1d2d50;
+    border: 1px solid #d2d9e8;
+}
