@@ -1,6 +1,9 @@
 ## Aplicacion de Buffet para la EMHM
 <img width="745" height="665" alt="image" src="https://github.com/user-attachments/assets/774745d9-6135-4cd3-9218-6d0af3534656" />
+<hr>
+## Link de la Aplicacion
 https://tere-99.github.io/buffet/
+<hr>
 
 ## Funcionamiento
 <p>Se introduce el nombre de la persona que compra, el monto y se indica si paga con <em>Efectivo</em> o con <em>Mercado Pago</em>.</p>
